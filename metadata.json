@@ -1,0 +1,7 @@
+{
+  "name": "Agri-Advisor AI",
+  "description": "AI-powered agricultural advisor for crop identification, disease diagnosis, and cultivation guidance.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
